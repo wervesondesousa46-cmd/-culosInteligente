@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROMOÇÃO: Óculos Inteligente | Proteção Contra Luz Azul</title>
+    <style>
+        /* Reset e configurações gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a2a6c;
+        }
+        
+        .logo span {
+            color: #fdbb2d;
+        }
+        
+        .promo-badge {
+            background: linear-gradient(to right, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        /* Banner de Promoção */
+        .promo-banner {
+            background: linear-gradient(to right, #b21f1f, #fdbb2d);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #1a2a6c;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Produtos */
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        
+        .product-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            padding: 30px;
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #b21f1f;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .product-image {
+            height: 200px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .product-title {
+            font-size: 1.5rem;
+            color: #1a2a6c;
+            margin-bottom: 15px;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: #b21f1f;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        
+        .old-price {
+            text-decoration: line-through;
+            color: #777;
+            font-size: 1.3rem;
+        }
+        
+        .economy {
+            background: #fdbb2d;
+            color: #333;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px 0;
+        }
+        
+        .cta-button {
+            display: block;
+            background: linear-gradient(to right, #1a2a6c, #b21f1f);
+            color: white;
+            padding: 18px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(26, 42, 108, 0.4);
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(26, 42, 108, 0.6);
+        }
+        
+        .payment-info {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        
+        /* Benefícios */
+        .benefits {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #1a2a6c;
+            margin-bottom: 30px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-item {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-title {
+            font-size: 1.3rem;
+            color: #1a2a6c;
+            margin-bottom: 10px;
+        }
+        
+        /* Formas de Pagamento */
+        .payment-methods {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .payment-methods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .payment-method {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .payment-method:hover {
+            transform: translateY(-5px);
+        }
+        
+        .payment-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .payment-name {
+            font-weight: bold;
+            color: #1a2a6c;
+        }
+        
+        /* Depoimentos */
+        .testimonials {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #fdbb2d;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: #1a2a6c;
+        }
+        
+        .rating {
+            color: #fdbb2d;
+            margin-bottom: 10px;
+        }
+        
+        /* Garantia */
+        .guarantee {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        
+        .guarantee-badge {
+            background: #1a2a6c;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        /* Vídeos */
+        .videos {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* FAQ */
+        .faq {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 40px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #1a2a6c;
+            margin-bottom: 10px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            color: #555;
+            display: none;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        /* Oferta final */
+        .final-offer {
+            background: linear-gradient(to right, #1a2a6c, #b21f1f);
+            color: white;
+            border-radius: 10px;
+            margin: 30px 0;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .final-offer .price {
+            color: #fdbb2d;
+        }
+        
+        .countdown {
+            font-size: 1.5rem;
+            margin: 20px 0;
+            color: #fdbb2d;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-radius: 10px;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                padding: 20px;
+            }
+            
+            .price {
+                font-size: 2rem;
+            }
+            
+            .cta-button {
+                padding: 15px;
+                font-size: 1.1rem;
+            }
+            
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .product-card {
+                width: 100%;
+            }
+            
+            .videos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .payment-methods-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">ÓCULOS <span>INTELIGENTE</span></div>
+                <div class="promo-badge">PROMOÇÃO RELÂMPAGO!</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner de Promoção -->
+    <div class="container">
+        <div class="promo-banner">
+            🚨 OFERTA POR TEMPO LIMITADO! FRETE GRÁTIS + PAGUE NA ENTREGA 🚨
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="container">
+        <div class="hero">
+            <h1>PROTEÇÃO COMPLETA PARA SEUS OLHOS</h1>
+            <p class="subtitle">Os Óculos Inteligentes com tecnologia avançada contra a luz azul. Reduza o cansaço visual, dores de cabeça e melhore sua qualidade de vida!</p>
+            
+            <div class="products">
+                <!-- Produto 1: 1 Unidade -->
+                <div class="product-card">
+                    <div class="product-badge">MAIS VENDIDO</div>
+                    <div class="product-image">
+                        <img src="https://logzz-s3.s3.us-east-2.amazonaws.com/uploads/files/products/20250909-135526prok2d1x.jpeg" alt="Óculos Inteligente - Proteção Contra Luz Azul">
+                    </div>
+                    <h2 class="product-title">1 UNIDADE</h2>
+                    <div class="old-price">De R$ 197,00</div>
+                    <div class="price">R$ 149,90</div>
+                    <div class="economy">ECONOMIZE R$ 47,10</div>
+                    
+                    <ul style="text-align: left; margin: 20px 0; padding-left: 20px;">
+                        <li>Proteção contra luz azul</li>
+                        <li>Alívio imediato da vista cansada</li>
+                        <li>Design moderno e confortável</li>
+                        <li>Garantia de 30 dias</li>
+                    </ul>
+                    
+                    <a href="https://entrega.logzz.com.br/pay/memxl267m/jcczx-1-unidade-oculos-inteligente" class="cta-button">
+                        COMPRAR 1 UNIDADE
+                    </a>
+                    <div class="payment-info">✅ Pague na entrega | 🚚 Frete grátis</div>
+                </div>
+                
+                <!-- Produto 2: 2 Unidades -->
+                <div class="product-card">
+                    <div class="product-badge">MELHOR OFERTA</div>
+                    <div class="product-image">
+                        <img src="https://logzz-s3.s3.us-east-2.amazonaws.com/uploads/files/products/20250909-135526prok2d1x.jpeg" alt="Óculos Inteligente - Proteção Contra Luz Azul">
+                    </div>
+                    <h2 class="product-title">2 UNIDADES</h2>
+                    <div class="old-price">De R$ 394,00</div>
+                    <div class="price">R$ 189,90</div>
+                    <div class="economy">ECONOMIZE R$ 204,10</div>
+                    
+                    <ul style="text-align: left; margin: 20px 0; padding-left: 20px;">
+                        <li>Leve 2 por um preço especial</li>
+                        <li>Ideal para presentear ou ter um de reserva</li>
+                        <li>Proteção máxima para você e quem você ama</li>
+                        <li>Garantia de 30 dias</li>
+                    </ul>
+                    
+                    <a href="https://entrega.logzz.com.br/pay/memxl267m/jilfu-2-unidades-oculos-inteligentess" class="cta-button">
+                        COMPRAR 2 UNIDADES
+                    </a>
+                    <div class="payment-info">✅ Pague na entrega | 🚚 Frete grátis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="container">
+        <div class="benefits">
+            <h2 class="section-title">POR QUE VOCÊ PRECISA DESTES ÓCULOS?</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔵</div>
+                    <h3 class="benefit-title">Proteção Total</h3>
+                    <p>Bloqueia 99% da luz azul nociva de telas e dispositivos</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">👁️</div>
+                    <h3 class="benefit-title">Alívio Imediato</h3>
+                    <p>Reduz cansaço visual, dores de cabeça e insônia</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">💎</div>
+                    <h3 class="benefit-title">Alta Definição</h3>
+                    <p>Lentes premium para máxima nitidez e conforto</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">🕶️</div>
+                    <h3 class="benefit-title">Design Moderno</h3>
+                    <p>Estilo incomparável para uso no dia a dia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vídeos -->
+    <section class="container">
+        <div class="videos">
+            <h2 class="section-title">VEJA OS ÓCULOS EM AÇÃO</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 20px;">Confira como nossos clientes estão usando e se beneficiando dos Óculos Inteligentes no seu dia a dia.</p>
+            
+            <div class="videos-grid">
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/sIKylkg5MWY" title="Vídeo demonstrativo dos Óculos Inteligentes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/WeJMcZQt32s" title="Depoimento sobre os Óculos Inteligentes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Garantia -->
+    <section class="container">
+        <div class="guarantee">
+            <div class="guarantee-badge">GARANTIA DE 30 DIAS</div>
+            <h2 class="section-title">COMPRA 100% SEGURA</h2>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 20px;">Se você não ficar completamente satisfeito com seu Óculos Inteligente, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia!</p>
+            <p style="font-weight: bold;">✅ Teste sem riscos | ✅ Devolução fácil | ✅ Suporte 24/7</p>
+        </div>
+    </section>
+
+    <!-- Formas de Pagamento -->
+    <section class="container">
+        <div class="payment-methods">
+            <h2 class="section-title">FORMAS DE PAGAMENTO ACEITAS</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 20px;">Oferecemos diversas opções de pagamento para facilitar sua compra. Escolha a que melhor se adequa a você!</p>
+            
+            <div class="payment-methods-grid">
+                <div class="payment-method">
+                    <div class="payment-icon">💳</div>
+                    <div class="payment-name">Cartão de Crédito</div>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">🏦</div>
+                    <div class="payment-name">Boleto Bancário</div>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">📱</div>
+                    <div class="payment-name">PIX</div>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">💰</div>
+                    <div class="payment-name">Pagamento na Entrega</div>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">💳</div>
+                    <div class="payment-name">Débito Online</div>
+                </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon">🔗</div>
+                    <div class="payment-name">Transferência</div>
+                </div>
+            </div>
+            
+            <p style="margin-top: 30px; font-weight: bold; color: #1a2a6c;">💡 Parcele em até 12x no cartão ou pague à vista com desconto!</p>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="container">
+        <div class="testimonials">
+            <h2 class="section-title">O QUE NOSSOS CLIENTES DIZEM</h2>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Compro há 2 anos e minha vista cansada diminuiu 90%. Recomendo!"</p>
+                    <p class="testimonial-author">- Maria S., São Paulo</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Trabalho 10h por dia no computador. Esses óculos mudaram minha vida!"</p>
+                    <p class="testimonial-author">- João P., Rio de Janeiro</p>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="rating">★★★★★</div>
+                    <p class="testimonial-text">"Comprei para minha filha que estuda muito. Ela diz que as dores de cabeça sumiram!"</p>
+                    <p class="testimonial-author">- Ana L., Belo Horizonte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2024 Óculos Inteligente. Todos os direitos reservados.</p>
+                <p>Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Script para FAQ (caso queira implementar)
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const faqItem = this.parentNode;
+                    faqItem.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
